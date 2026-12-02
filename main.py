@@ -8,7 +8,7 @@ at most one position. Strategy:
   established uptrend and stays in cash through a falling tape.
 - Size: volatility-scaled fraction of equity (mean absolute 1-bar return
   over 20 bars; 50% at 10 bps vol, clamped to 10%..100%).
-- Exit: trailing stop 120 bps under the highest close since entry, or a
+- Exit: trailing stop 100 bps under the highest close since entry, or a
   1440-bar time stop.
 - Safety: if no order has filled by bar 1400, buy once at min notional
   scale (full available size) so the race guardrail (>= 1 trade) holds.
@@ -32,7 +32,7 @@ VOL_BARS = 20
 BASE_FRAC_BPS = 5000
 MIN_FRAC_BPS = 1000
 MAX_FRAC_BPS = 10000
-TRAIL_BPS = 120
+TRAIL_BPS = 100
 TIME_STOP_BARS = 1440
 SAFETY_BAR = 1400
 MAX_SLIPPAGE_BPS = 10000
